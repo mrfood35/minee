@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "jaseclient",
+  "version": "${version}",
+  "name": "Jase Client",
+  "description": "Storage ESP, sus chunk scanner, fullbright, zoom, custom FOV and info HUD. Press Right Shift for the menu.",
+  "authors": ["Jase"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.jaseclient.JaseClient"]
+  },
+  "mixins": ["jaseclient.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
